@@ -49,7 +49,7 @@ function isBoardFull() {
   }
   return true;
 }
-
+  
 // handle win
 
 function handleWin() {
